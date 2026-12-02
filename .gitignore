@@ -1,3 +1,4 @@
+.DS_Store
 .vscode/launch.json
 
 # Python virtual environment
@@ -5,7 +6,7 @@
 venv/
 env/
 ENV/
-
+ 
 # Python cache files
 __pycache__/
 *.py[cod]
