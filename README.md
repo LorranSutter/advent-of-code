@@ -1,6 +1,6 @@
 # 🎄 Advent of Code
 
-[![Dashboard](https://img.shields.io/badge/Dashboard-coding--challenges-blue?style=for-the-badge)](https://github.com/LorranSutter/coding-challenges) <!-- BADGE:START -->[![Solved Challenges](https://img.shields.io/badge/Solved%20Challenges-118-brightgreen?style=for-the-badge&logo=python&logoColor=white)](https://adventofcode.com/)<!-- BADGE:END -->
+[![Dashboard](https://img.shields.io/badge/Dashboard-coding--challenges-blue?style=for-the-badge)](https://github.com/LorranSutter/coding-challenges) <!-- BADGE:START -->[![Solved Challenges](https://img.shields.io/badge/Solved%20Challenges-120-brightgreen?style=for-the-badge&logo=python&logoColor=white)](https://adventofcode.com/)<!-- BADGE:END -->
 
 This repository contains my solutions for the [Advent of Code](https://adventofcode.com/) event.
 
@@ -9,7 +9,7 @@ Advent of Code is an annual coding challenge that runs from December 1st to Dece
 <!-- SUMMARY:START -->
 ## 📊 Progress
 
-> **Overall: 118/224 parts solved (53%)**
+> **Overall: 120/224 parts solved (54%)**
 
 ### [2022](./2022/)
 
@@ -29,7 +29,7 @@ Advent of Code is an annual coding challenge that runs from December 1st to Dece
 
 ### [2026](./2026/)
 
-`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **2/50** parts solved (4%)
+`████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **4/50** parts solved (8%)
 
 <!-- SUMMARY:END -->
 
